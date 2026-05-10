@@ -1,0 +1,7 @@
+Cambios
+
+Launcher (v1.0.1):
+- NaN
+
+Juego (v0.4.1):
+- NaN
