@@ -16,8 +16,8 @@ $files = @(
   "launcher_win.spec",
   "installer_updater.spec",
   "version_win_launcher.txt",
-  "Launcher_Portable.py",
-  "Launcher_Portable.spec"
+  "GameVersion.txt",
+  "*.spec"
 )
 
 foreach ($folder in $folders) {
